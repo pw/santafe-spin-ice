@@ -42,6 +42,11 @@ model — nothing is asserted because a model asserted it.
   # -> 0.135226286409...  (matches the free-fermion prediction to ~1e-14)
   ```
 
+- **`multiplicity_check.py`** — independently derives/verifies the dimer multiplicities (internal 4,
+  external 12) by exhaustively enumerating the ground-state-compatible configurations of a cut patch
+  around one plaquette, on the raw island lattice (no eight-vertex input). Prints the defect-number
+  histogram and confirms the minimum-defect counts are exactly 4 and 12. See the paper, Appendix C.
+
 - **`make_figure.py`** — regenerates the lattice figure from the encoded coordinates.
 
 ## The closed form
